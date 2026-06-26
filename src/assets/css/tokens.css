@@ -1,0 +1,75 @@
+:root {
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  --fs-hero: 58px;
+  --fs-h1:   40px;
+  --fs-h2:   40px;
+  --fs-h3:   21px;
+  --fs-body: 16px;
+  --fs-s:    14px;
+  --fs-xs:   13px;
+  --fs-xxs:  11px;
+
+  --fw-400: 400;
+  --fw-500: 500;
+  --fw-600: 600;
+  --fw-700: 700;
+  --fw-800: 800;
+
+  --lh-tight:    1.1;
+  --lh-snug:     1.2;
+  --lh-heading:  1.3;
+  --lh-ui:       1.4;
+  --lh-body:     1.7;
+  --lh-relaxed:  1.75;
+
+  --ls-tightest: -0.03em;
+  --ls-tight:    -0.02em;
+  --ls-snug:     -0.01em;
+  --ls-normal:    0em;
+  --ls-wide:      0.02em;
+  --ls-wider:     0.06em;
+  --ls-widest:    0.1em;
+
+  --yellow-700: #d98f00;
+  --yellow-600: #F0A500;
+  --yellow-100: #FEF3D7;
+
+  --navy-700: #0F1C2E;
+  --navy-600: #1A2B40;
+  --navy-100: #D0D9E3;
+
+  --gray-700: #374151;
+  --gray-300: #5C6470;
+  --gray-200: #d1d5db;;
+
+  --accent: var(--yellow-600);
+  --accent-hover: var(--yellow-700);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 40px;
+  --space-8: 48px;
+  --space-9: 64px;
+
+  --radius-sm: 4px; /* Small inputs, chips */
+  --radius-md: 6px; /* Buttons (use pill instead where possible) */
+  --radius-lg: 12px; /* Feature boxes, float cards */
+  --radius-xl: 16px; /* Service cards, stat cards */
+  --radius-2xl: 20px; /* Hero image card, about images */
+  --radius-3xl: 24px; /* Large image containers */
+  --radius-pill: 9999px; /* All buttons, nav CTA, section tags, badges */
+
+  --max-width: 1200px;
+  --section-padding-sm: 80px;
+  --section-padding-lg: 120px;
+
+  --z-sticky: 100;
+  --z-raised: 10;
+  --z-base: 0;
+}
